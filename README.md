@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
   
 # Business Intelligence Dashboard for Inflation and Cost‑of‑Living Analysis in Ethiopia
@@ -98,3 +99,7 @@ default@35194d8c63ef:/opt/airflow$
 
 
 
+=======
+# inflation-and-cost-of-living
+Analysis of inflation trends and cost of living data
+>>>>>>> ab5412c95e52da2af8c6d666678eb37a7da2bc50

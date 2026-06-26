@@ -24,7 +24,10 @@ share/python-wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+<<<<<<< HEAD
 logs/
+=======
+>>>>>>> ab5412c95e52da2af8c6d666678eb37a7da2bc50
 MANIFEST
 
 # PyInstaller
